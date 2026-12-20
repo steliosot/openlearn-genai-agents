@@ -25,4 +25,25 @@ Imagine giving the model this instruction.
 
 In **decide.py**, a Python function plays the part of that model. It receives an already interpreted group size. The script prints the proposed next step and stops. A live model would also need to interpret phrases like “my partner and I”. It could make a mistake even when the instruction is clear.
 
-Which part of the table would change if the group also needed a whiteboard?
+You can trace each decision on paper or run a personal copy of `decide.py`. On a Mac, type `python3` and a space in Terminal, drag in the saved file and press Return.
+
+<!-- openlearn:question
+prompt: "Four students need a room with a whiteboard. You know only that Birch seats four. What should the assistant do next?"
+choices:
+  - "Recommend Birch because the seats are enough."
+  - "Ask the students for their group size again."
+  - "Check whether Birch has a whiteboard."
+correct: 3
+hint: "Which part of the request still lacks supporting evidence?"
+-->
+
+<!-- openlearn:question
+for: "Materials/decide.py"
+prompt: "What does decide.py do when the group size is zero?"
+choices:
+  - "It proposes a lookup for zero people."
+  - "It asks how many people need seats."
+  - "It ends without proposing an action."
+correct: 1
+hint: "Does the condition inside decide treat zero and a missing value the same way?"
+-->

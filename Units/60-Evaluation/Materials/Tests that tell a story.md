@@ -22,4 +22,25 @@ Find the first difference between the expected and actual traces. Was the wrong 
 
 A **regression test** preserves a case that once failed so the same mistake is easier to notice in future. After repairing a bug, run the other cases too. A change that accepts every room could fix one test and break several others.
 
-Our simulated model always proposes the same names for the same case. The tests tell us how the host handles those proposals. What would you measure if a live model sometimes proposed a different room?
+Our simulated model always proposes the same names for the same case. The tests tell us how the host handles those proposals.
+
+<!-- openlearn:question
+prompt: "A live model suggests different rooms on two runs. Which test still checks whether each recommendation meets the seating goal?"
+choices:
+  - "Require the same room name on every run."
+  - "Require the same wording in every reply."
+  - "Compare the cited seat count with the group size on each run."
+correct: 3
+hint: "What needs to stay true for the group even if the room name changes?"
+-->
+
+<!-- openlearn:question
+for: "Materials/evaluate.py"
+prompt: "Which status does the unmodified evaluate.py actually return for the exact fit case?"
+choices:
+  - "no fit among proposals"
+  - "ask approval"
+  - "booked"
+correct: 1
+hint: "When both counts are four, which branch runs before the program reaches the approval check?"
+-->

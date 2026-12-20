@@ -24,4 +24,25 @@ This order gives a repeated request a precise explanation. Think about a student
 
 A real app would get confirmation through an independent user interface and tie it to the correct user and request. It would also need the booking service to handle simultaneous requests. Two people might click Confirm before either sees a change in availability.
 
-Here, one Python process handles a single student's attempts in order. The model never supplies its own approval. What would go wrong if a generated sentence saying “Confirmed” counted as a click?
+Here, one Python process handles a single student's attempts in order. The model never supplies its own approval.
+
+<!-- openlearn:question
+prompt: "A student confirms Birch for Tuesday afternoon, but only Oak remains available at that time. What should the assistant do?"
+choices:
+  - "Reserve Oak because the time is unchanged."
+  - "Ask the student to confirm Oak for that time."
+  - "Move Birch to another time without asking."
+correct: 2
+hint: "Which details did the student see when they confirmed the original booking?"
+-->
+
+<!-- openlearn:question
+for: "Materials/approve.py"
+prompt: "In approve.py, why does the final repeated booking request return Already recorded?"
+choices:
+  - "The program checks existing bookings before checking availability."
+  - "The second click restores the slot to the available set."
+  - "A matching confirmation always means the booking already exists."
+correct: 1
+hint: "On the second attempt, which check does the program reach first after matching the confirmation?"
+-->

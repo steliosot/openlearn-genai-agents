@@ -23,4 +23,4 @@ Save your predictions and the observations that changed your mind. The course en
 
 ## Open in OpenLearn
 
-Choose a workspace, open the course key and select **Import module**. Each unit has its own chat, exercises and milestones. Instructors can use the [OpenLearn course template](https://github.com/steliosot/openlearn-course-template) to adapt these materials. Keep private model credentials and student work outside the repository.
+Choose a workspace, open the course key and select **Import module**. Each unit has its own chat, exercises and milestones. In **OpenLearn 0.3.3 or later**, choose an answer in the **Quick check** after each reading and Python example. Look in the unit chat for feedback. Instructors can use the [OpenLearn course template](https://github.com/steliosot/openlearn-course-template) to adapt these materials. Keep private model credentials and student work outside the repository.

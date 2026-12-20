@@ -27,4 +27,23 @@ In **loop.py**, the selector always proposes the first untried room. A model cou
 
 A search that tried every room can report that no listed room fits. A search that ran out of calls can only report what it checked. This difference matters when someone is about to walk across campus.
 
-If the goal were “find the smallest room that fits”, when would the first match be enough?
+<!-- openlearn:question
+prompt: "A search uses its last lookup without finding a fit. Oak remains unchecked. What can the assistant report?"
+choices:
+  - "No listed room fits the group."
+  - "Oak must be large enough for the group."
+  - "None of the rooms checked so far fits the group."
+correct: 3
+hint: "Which rooms have actually contributed evidence about capacity?"
+-->
+
+<!-- openlearn:question
+for: "Materials/loop.py"
+prompt: "With the inputs shown in loop.py, how many lookups does the assistant make before it finds a match?"
+choices:
+  - "Two lookups."
+  - "Three lookups."
+  - "One lookup."
+correct: 2
+hint: "In directory order, which room first meets the five-seat requirement?"
+-->

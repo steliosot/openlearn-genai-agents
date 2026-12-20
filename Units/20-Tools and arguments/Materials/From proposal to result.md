@@ -21,4 +21,25 @@ A missing room in the directory gives us a different problem from malformed JSON
 
 ## Read the result carefully
 
-The directory says Birch seats four. A student asks, “So can I use it at noon?” What would a separate availability tool need as input? What evidence would it return?
+The directory records how many seats a room has. The booking calendar records which times are available. Each tool can support a different claim.
+
+<!-- openlearn:question
+prompt: "A lookup confirms that Birch seats four. What evidence would establish whether the group can use it at noon on Tuesday?"
+choices:
+  - "A second lookup of Birch’s capacity."
+  - "A calendar check for Birch at the requested time."
+  - "A list of other rooms that seat four."
+correct: 2
+hint: "What information about the request would be missing from the directory record?"
+-->
+
+<!-- openlearn:question
+for: "Materials/room_tool.py"
+prompt: "What status does room_tool.py return for a lookup of Birch with an extra field named seats?"
+choices:
+  - "found"
+  - "invalid room"
+  - "wrong fields"
+correct: 3
+hint: "Which check runs before the host examines the room name?"
+-->

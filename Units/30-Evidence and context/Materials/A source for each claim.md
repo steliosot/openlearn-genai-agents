@@ -24,4 +24,25 @@ Our script prints the selected evidence. You will play the role of the generator
 - A retrieval mistake leaves a relevant record out of the context.
 - A generation mistake makes a claim that the selected records cannot support.
 
-A word match alone cannot establish the meaning of a record. Both “Birch has a projector” and “Birch has no projector” match the same two words. What should the assistant say if both appear without a date?
+A word match alone cannot establish the meaning of a record. Both “Birch has a projector” and “Birch has no projector” match the same two words.
+
+<!-- openlearn:question
+prompt: "Two undated records disagree about a projector in Birch. Which response is best supported?"
+choices:
+  - "The records disagree. I’ll need a current equipment list."
+  - "Birch has a projector because one record says so."
+  - "Birch has no projector because the second record says so."
+correct: 1
+hint: "What would let you decide which record describes the room today?"
+-->
+
+<!-- openlearn:question
+for: "Materials/evidence.py"
+prompt: "In evidence.py, why does the search for a projector in Birch skip record R4?"
+choices:
+  - "The word projector is missing from R4."
+  - "R4 names Cedar, so only one search term matches."
+  - "The search stops after the first Birch record."
+correct: 2
+hint: "Which two whole words must occur together in the same record?"
+-->
