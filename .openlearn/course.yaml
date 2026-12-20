@@ -1,0 +1,23 @@
+name: Introduction to Agents for Generative AI
+shortTitle: AI
+description: Guide a study-room assistant from its first decision to a tested booking simulation. Practise tool use, evidence, stopping rules and human approval in offline Python labs.
+milestones:
+  10-Goals and decisions:
+    - Trace how a room request leads to a question or a lookup.
+    - Write a goal with an observable success condition and a clear limit.
+  20-Tools and arguments:
+    - Explain which part of a tool request names the action and which supplies the input.
+    - Reject a malformed request and distinguish it from a valid lookup with no match.
+  30-Evidence and context:
+    - Cite the room record that supports a specific claim.
+    - Recognise an unanswered question and ask for the missing evidence.
+  40-Action loops:
+    - Trace how one observation changes the next action.
+    - Demonstrate a match, an exhausted search and a stop at the action limit.
+  50-Human approval:
+    - Keep a room suggestion separate from an approved reservation.
+    - Show that changing the room or time invalidates approval for the original choice.
+  60-Evaluation:
+    - Reproduce a failed test and explain the incorrect decision.
+    - Repair the decision rule and add a new regression test.
+    - Describe one limitation of evaluating a scripted model.
